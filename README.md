@@ -11,7 +11,7 @@ Install the [Silicon Labs USB to UART driver](https://www.silabs.com/products/de
 PyPI package `pydobot` is a different project. Install this one from GitHub:
 
 ```sh
-pip install git+https://github.com/shiv207/pydobot.git
+pip install git+https://github.com/shiv207/pydobot_for_devs.git
 ```
 
 From a checkout, use `pip install -e .` instead.
